@@ -1,0 +1,359 @@
+/* ---------------- Reset / Base ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root, .App {
+  height: 100%;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+  background-color: #0a0013; /* consistent dark background */
+  color: #e0caff;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* ---------------- Navbar ---------------- */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #24003d;
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+  box-shadow: 0 0 15px #ff00bb54;
+  z-index: 100;
+  border-bottom: 1px solid #ff00883d;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar a {
+  color: #92246b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.navbar a:hover {
+  color: #fff;
+  text-shadow: 0 0 8px #fc86cf, 0 0 15px #4f0e3a;
+}
+
+/* ---------------- CV Container ---------------- */
+.cv-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 120px 40px 40px 40px; /* top padding for navbar */
+  background-color: #0a0013; /* consistent dark background */
+}
+
+/* ---------------- Left CV Content ---------------- */
+.cv-content {
+  width: 70%;
+  background: linear-gradient(145deg, #290019, #5d032e);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 40px  #ff00bb54;
+  border: 1px solid  #ff00bb54;
+  transition: all 0.4s ease-in-out;
+}
+
+.cv-content:hover {
+  box-shadow: 0 0 50px #b0208c56, 0 0 80px #ff33dac7;
+}
+
+/* ---------------- Right Download Panel ---------------- */
+.download-panel {
+  width: 25%;
+  background: radial-gradient(circle at top left, #310f32, #71113a);
+  padding: 50px 20px;
+  border-radius: 15px;
+  border: 1px solid #ff00bb54;;
+  box-shadow: 0 0 35px #ff00bb54;;
+  text-align: center;
+  color: #e0caff;
+}
+
+.download-panel h3 {
+  color: #a92593;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px #51025896;
+}
+
+.download-panel p {
+  margin-bottom: 20px;
+}
+
+.download-btn {
+  display: inline-block;
+  background: #6d290c;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 0 20px #ff5c338b;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #8b095e;
+  box-shadow: 0 0 30px #fa66ffcc;
+  transform: translateY(-4px);
+}
+
+/* ---------------- Profile Picture ---------------- */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover; /* keeps aspect ratio */
+  border: 2px solid #ff00bb54;
+  margin-bottom: 15px;
+  box-shadow: 0 0 20px #ff00bb54;
+}
+
+/* ---------------- Section Styling ---------------- */
+.section {
+  margin-bottom: 50px;
+  text-align: center;
+  padding: 25px;
+  background: rgba(50, 0, 90, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ff00bb54;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-shadow: 0 0 10px#ff00bb54;
+}
+
+/* ---------------- Skills ---------------- */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.skills-list li {
+  list-style: none;
+  background: #ff00bb54;
+  padding: 12px 25px;
+  border-radius: 25px;
+  box-shadow: 0 0 15px#ff00bb54;
+  transition: all 0.3s ease;
+}
+
+.skills-list li:hover {
+  background: #ff00aa;
+  box-shadow: 0 0 25px#ff00bb54;
+  transform: scale(1.05);
+}
+
+/* ---------------- Portfolio Cards ---------------- */
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.project-card {
+  background: #ff00bb54;
+  padding: 25px;
+  border-radius: 15px;
+  width: 240px;
+  box-shadow: 0 0 20px #ff00bb54;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  text-align: center;
+  color: #fff;
+}
+
+.project-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 35px #ff00bb54;
+}
+
+/* ---------------- Contact Button ---------------- */
+.contact-btn {
+  display: inline-block;
+  background: #ff00bb54;
+  padding: 12px 25px;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  box-shadow: 0 0 20px #8a2be255;
+  font-weight: 600;
+}
+
+.contact-btn:hover {
+  background: #ff00bb54;
+  box-shadow: 0 0 25px #ff66d6cc;
+  transform: translateY(-2px);
+}
+
+/* ---------------- Contact Form ---------------- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #ff00c844;
+  background-color: rgba(50, 0, 90, 0.3);
+  color: #e0caff;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: none;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #611461;
+  outline: none;
+  box-shadow: 0 0 10px #7a016e88;
+}
+
+.contact-btn {
+  align-self: center;
+  padding: 12px 30px;
+  border-radius: 12px;
+  border: none;
+  background-color: #7e1878;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 20px #9b33ff88;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #7b0c6e;
+  box-shadow: 0 0 25px #82056bcc;
+  transform: translateY(-2px);
+}
+
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.project-card {
+  background: #82056bcc;
+  padding: 15px;
+  border-radius: 15px;
+  width: 240px;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 0 20px #82056bcc;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px#82056bcc;
+}
+
+.project-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* ---------------- Footer ---------------- */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #dd22abbf;
+  border-top: 1px solid #7b00ff44;
+  padding-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* ---------------- Animations ---------------- */
+.fade-in {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 900px) {
+  .cv-container {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 140px;
+  }
+
+  .cv-content, .download-panel {
+    width: 90%;
+    margin: 20px 0;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .project-card {
+    width: 90%;
+  }
+
+  .skills-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .download-panel {
+    padding: 30px 15px;
+  }
+}
